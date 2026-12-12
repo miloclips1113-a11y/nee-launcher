@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5fe6ff"/>
+      <stop offset="0.55" stop-color="#1e90ff"/>
+      <stop offset="1" stop-color="#1b4dff"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0.5" cy="0.38" r="0.75">
+      <stop offset="0" stop-color="#0d1a33"/>
+      <stop offset="1" stop-color="#03050a"/>
+    </radialGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="none" stroke="#1e90ff" stroke-opacity="0.25" stroke-width="4"/>
+  <g filter="url(#glow)">
+    <path d="M256 70 L417 163 L417 349 L256 442 L95 349 L95 163 Z" fill="none" stroke="url(#g)" stroke-width="18" stroke-linejoin="round"/>
+    <path d="M176 352 V160 h46 l70 104 V160 h46 v192 h-46 l-70 -104 v104 z" fill="url(#g)"/>
+    <path d="M338 160 l22 -22 v236 l-22 -22 z" fill="#5fe6ff" opacity="0.85"/>
+  </g>
+</svg>

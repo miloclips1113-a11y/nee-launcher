@@ -1,0 +1,34 @@
+appId: com.nee.launcher
+productName: NEE Launcher
+copyright: Copyright © 2026 NEE
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+extraResources:
+  - from: resources
+    to: resources
+win:
+  target: [nsis]
+  icon: build/icon.ico
+  signAndEditExecutable: false
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: NEE Launcher
+  artifactName: NEE-Launcher-Setup-${version}.exe
+linux:
+  target: [AppImage]
+  icon: build/icon.png
+  category: Game
+  artifactName: NEE-Launcher-${version}.AppImage
+mac:
+  target: [dmg]
+  icon: build/icon.png
+  category: public.app-category.games
+  artifactName: NEE-Launcher-${version}.dmg
+publish: null
